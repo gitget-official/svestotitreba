@@ -45,7 +45,7 @@ jobs:
         run: dotnet publish Planiraj.API/Planiraj.API.csproj --configuration Release --no-build --output ${{ runner.temp }}/api
 
       - name: Upload artifact for deployment job
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: .net-app
           path: ${{ runner.temp }}/api
